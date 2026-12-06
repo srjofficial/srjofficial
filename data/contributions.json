@@ -1,15 +1,14 @@
 {
   "username": "srjofficial",
   "stats": {
-    "total_last_year": 231,
-    "current_streak": 3,
+    "total_last_year": 232,
+    "current_streak": 4,
     "longest_streak": 136,
     "best_day": {
       "date": "2026-10-24",
       "count": 30
     },
     "monthly_totals": {
-      "2025-11": 0,
       "2025-12": 0,
       "2026-01": 0,
       "2026-02": 11,
@@ -22,45 +21,10 @@
       "2026-09": 43,
       "2026-10": 66,
       "2026-11": 32,
-      "2026-12": 3
+      "2026-12": 4
     }
   },
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1878,6 +1842,11 @@
     },
     {
       "date": "2026-12-05",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-06",
       "count": 0,
       "level": 0
     }
