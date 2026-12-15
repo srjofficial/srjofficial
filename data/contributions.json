@@ -1,8 +1,8 @@
 {
   "username": "srjofficial",
   "stats": {
-    "total_last_year": 238,
-    "current_streak": 5,
+    "total_last_year": 239,
+    "current_streak": 0,
     "longest_streak": 136,
     "best_day": {
       "date": "2026-10-24",
@@ -21,7 +21,7 @@
       "2026-09": 43,
       "2026-10": 66,
       "2026-11": 32,
-      "2026-12": 10
+      "2026-12": 11
     }
   },
   "days": [
@@ -1847,6 +1847,16 @@
     },
     {
       "date": "2026-12-13",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-14",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-15",
       "count": 0,
       "level": 0
     }
